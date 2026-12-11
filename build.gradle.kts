@@ -94,7 +94,7 @@ val devJar = tasks.register<Jar>("devJar") {
 }*/
 
 tasks.named<Wrapper>("wrapper") {
-    gradleVersion = "9.9.3"
+    gradleVersion = "9.9.4"
 }
 
 tasks.withType<GenerateModuleMetadata>().configureEach {
