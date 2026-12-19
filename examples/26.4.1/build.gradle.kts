@@ -21,7 +21,18 @@ scala {
 
 repositories {
     mavenLocal()
-    mavenCentral()
+    maven {
+        name = "GoogleMirror"
+        url = uri("https://maven-central.storage-download.googleapis.com/maven2")
+        content {
+            excludeGroup("net.minecraft")
+        }
+    }
+    mavenCentral {
+        content {
+            excludeGroup("net.minecraft")
+        }
+    }
     maven {
         name = "Main"
         url = uri("https://maven.kotori316.com")
@@ -32,9 +43,9 @@ repositories {
 }
 
 dependencies {
-    minecraft(libs.minecraft.v260400)
+    minecraft(libs.minecraft.v260401)
     implementation(libs.fabric.loader)
-    implementation(libs.fabric.api.v260400)
+    implementation(libs.fabric.api.v260401)
 
     implementation(libs.bundles.scala)
     implementation(libs.bundles.cats)

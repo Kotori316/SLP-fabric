@@ -8,6 +8,10 @@ pluginManagement {
             name = "Kotori316"
             url = uri("https://maven.kotori316.com/")
         }
+        maven {
+            name = "GoogleMirror"
+            url = uri("https://maven-central.storage-download.googleapis.com/maven2")
+        }
         mavenCentral()
         gradlePluginPortal()
     }

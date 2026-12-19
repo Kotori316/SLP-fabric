@@ -1,5 +1,9 @@
 pluginManagement {
     repositories {
+        maven {
+            name = "GoogleMirror"
+            url = uri("https://maven-central.storage-download.googleapis.com/maven2")
+        }
         gradlePluginPortal()
         maven { url = uri("https://maven.fabricmc.net") }
     }
@@ -20,4 +24,4 @@ dependencyResolutionManagement {
 include("26.1.2")
 include("26.2.0")
 include("26.3.0")
-include("26.4.0")
+include("26.4.1")
